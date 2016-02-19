@@ -18,3 +18,11 @@ mirror.licenseInfo()
 3) Press Run and you should see the license info box to re-register.
 
 ![](http://cl.ly/0M1D3B0S0C1z/license-info.png)
+
+
+--
+If you're seeing something like this:
+
+![](http://cl.ly/3c1e1b3c1H21/error.png)
+
+Please uninstall from Sketch Toolbox and redownload the plugin from [homepage](http://magicmirror.design) and try again.
