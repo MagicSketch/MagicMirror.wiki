@@ -8,10 +8,10 @@ If you're experiencing certain issues with the plugin, especially when the menu 
 
 If none of the procedure works, it'd be very helpful to provide the following info
 
-- OS X version (El-Capitan should be fine)
-- Plugin Version (just to make sure)
-- Sketch Version (just to make sure)
-- Where did you download it? (Sketch Toolbox/Download from Website, etc)
-- attach a crash Log ([retrieving instructions](https://github.com/jamztang/MagicMirror/wiki/Retrieving-Crash-Log))
+1. OS X version (El-Capitan should be fine)
+2. Plugin Version (just to make sure)
+3. Sketch Version (just to make sure)
+4. Where did you download it? (Sketch Toolbox/Download from Website, etc)
+5. attach a crash Log ([retrieving instructions](https://github.com/jamztang/MagicMirror/wiki/Retrieving-Crash-Log))
 
 This will be very helpful for this 5 info, and [email me](mailto:james@magicmirror.design) :).
