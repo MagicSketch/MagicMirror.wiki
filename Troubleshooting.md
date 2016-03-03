@@ -2,14 +2,16 @@ If you're experiencing certain issues with the plugin, especially when the menu 
 
 - Don't use sketch toolbox (sorry there's a compatibility issue for now)
 - Use Sketch 3.6
-- Use Yosemite or above (yes magic mirror requires newer system framework)
-- Update to the latest plugin version through homepage.
-- Reinstall license key
+- Use Yosemite or above
+- Update to the latest plugin version through [homepage](http://magicmirror.design).
+- Reinstall license key ([guide](https://github.com/jamztang/MagicMirror/wiki/Command-Line-Deregister))
 
-If none of the procedure works, it'd be very helpful to provide the following info and [email me](mailto:james@magicmirror.design) :)
+If none of the procedure works, it'd be very helpful to provide the following info
 
 - OS X version (El-Capitan should be fine)
 - Plugin Version (just to make sure)
-- Sketch Version (just to masure)
-- attach a crash Log ([retrieving instructions](https://github.com/jamztang/MagicMirror/wiki/Retrieving-Crash-Log))
+- Sketch Version (just to make sure)
 - Where did you download it? (Sketch Toolbox/Download from Website, etc)
+- attach a crash Log ([retrieving instructions](https://github.com/jamztang/MagicMirror/wiki/Retrieving-Crash-Log))
+
+This will be very helpful for this 5 info, and [email me](mailto:james@magicmirror.design) :).
