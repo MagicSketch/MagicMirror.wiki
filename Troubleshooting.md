@@ -1,9 +1,12 @@
-If you're experiencing certain issues with the plugin, especially when the menu bars do nothing, this is the checklist we can go through:
+If you're experiencing certain issues with the plugin, especially when the menu bars do nothing, first we'll check our system requirements:
+
+- Sketch 3.6 or above (previous version available at [changelog](https://github.com/jamztang/MagicMirror/releases))
+- OSX Yosemite or above
+
+If your setup meets the requirement, we can go through this checklist for troubleshooting.
 
 - Please [Uninstall Manually](https://github.com/jamztang/MagicMirror/wiki/Uninstall-Manually)
 - Install without using Sketch Toolbox ([download page](http://magicmirror.design))
-- Update to Sketch 3.6
-- Use Yosemite or above
 - Try [Reactivate Pro Version](https://github.com/jamztang/MagicMirror/wiki/Reactivate-Pro-Version)
 
 If none of the procedure works, please [email me for support](https://github.com/jamztang/MagicMirror/wiki/Email-Me-for-Support) :)
