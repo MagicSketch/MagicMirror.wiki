@@ -9,4 +9,4 @@ If your setup meets the requirement, we can go through this checklist for troubl
 2. Install without using Sketch Toolbox ([download page](http://magicmirror.design))
 3. Try [Reactivate Pro Version](https://github.com/jamztang/MagicMirror/wiki/Reactivate-Pro-Version)
 
-If none of the procedure works, please [email me for support](https://github.com/jamztang/MagicMirror/wiki/Email-Me-for-Support) :)
+If none of the procedure works, and you can go through the [issues page](https://github.com/jamztang/MagicMirror/issues). If you believe it's something new, please report a new issue, or [email me for support](https://github.com/jamztang/MagicMirror/wiki/Email-Me-for-Support) :)
