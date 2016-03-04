@@ -4,7 +4,6 @@ If you're experiencing certain issues with the plugin, especially when the menu 
 - Install without using Sketch Toolbox ([download page](http://magicmirror.design))
 - Update to Sketch 3.6
 - Use Yosemite or above
-- Update to the latest plugin version through [homepage](http://magicmirror.design).
 - Reinstall license key ([guide](https://github.com/jamztang/MagicMirror/wiki/Command-Line-Deregister))
 
 If none of the procedure works, it'd be very helpful to provide the following info
