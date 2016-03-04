@@ -1,7 +1,8 @@
 If you're experiencing certain issues with the plugin, especially when the menu bars do nothing, this is the checklist we can go through:
 
-- Don't use sketch toolbox (sorry there's a compatibility issue for now)
-- Use Sketch 3.6
+- [Remove MagicMirror.sketchplugin from Plugins Folder](https://github.com/jamztang/MagicMirror/wiki/Clean-Plugins-Folder)
+- Install without using Sketch Toolbox ([download page](http://magicmirror.design))
+- Update to Sketch 3.6
 - Use Yosemite or above
 - Update to the latest plugin version through [homepage](http://magicmirror.design).
 - Reinstall license key ([guide](https://github.com/jamztang/MagicMirror/wiki/Command-Line-Deregister))
