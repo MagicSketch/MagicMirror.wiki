@@ -5,8 +5,8 @@ If you're experiencing certain issues with the plugin, especially when the menu 
 
 If your setup meets the requirement, we can go through this checklist for troubleshooting.
 
-- Please [Uninstall Manually](https://github.com/jamztang/MagicMirror/wiki/Uninstall-Manually)
-- Install without using Sketch Toolbox ([download page](http://magicmirror.design))
-- Try [Reactivate Pro Version](https://github.com/jamztang/MagicMirror/wiki/Reactivate-Pro-Version)
+1. Please [Uninstall Manually](https://github.com/jamztang/MagicMirror/wiki/Uninstall-Manually)
+2. Install without using Sketch Toolbox ([download page](http://magicmirror.design))
+3`. Try [Reactivate Pro Version](https://github.com/jamztang/MagicMirror/wiki/Reactivate-Pro-Version)
 
 If none of the procedure works, please [email me for support](https://github.com/jamztang/MagicMirror/wiki/Email-Me-for-Support) :)
