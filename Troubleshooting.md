@@ -1,7 +1,7 @@
 If you're experiencing certain issues with the plugin, especially when the menu bars do nothing, first we'll check our system requirements:
 
-- Sketch 3.6 or above (previous versions available at [changelog](https://github.com/jamztang/MagicMirror/releases))
-- OSX Yosemite or above
+- Sketch 3.91 or above (previous versions available at [changelog](https://github.com/jamztang/MagicMirror/releases))
+- OSX El-Capitan or above
 
 If your setup meets the requirement, we can go through this checklist for troubleshooting.
 
